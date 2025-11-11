@@ -1,5 +1,6 @@
 # Uvod v Git
-Muhamed je bil tu.asdasda
+Muhamed je bil tu.asdasd
+Muhamed je spet tu.
 
 Git je orodje, ki omogoča **sledenje spremembam** v datotekah in učinkovito **sodelovanje v skupinah**.  
 Nastal je leta 2005, ko ga je Linus Torvalds razvil za upravljanje izvorne kode Linux jedra.  
